@@ -10,6 +10,17 @@
 </p>
 
 <p align="center">
+  <a href="https://github.com/Gokulakrishnxn/cleanmymac/releases/latest"><img src="https://img.shields.io/github/v/release/Gokulakrishnxn/cleanmymac?label=download&color=8a4bf0" alt="Download"></a>
+  <img src="https://img.shields.io/badge/macOS-14%2B-555" alt="macOS 14+">
+  <img src="https://img.shields.io/badge/Swift-SwiftUI-f05138" alt="SwiftUI">
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-2ea44f" alt="MIT License"></a>
+</p>
+
+<p align="center">
+  Free and open source under the MIT License.
+</p>
+
+<p align="center">
   <img src="docs/smart-scan.jpg" width="820" alt="Smart Scan results">
 </p>
 
@@ -46,7 +57,18 @@
 
 ## Install
 
-### Option 1: Build the DMG (recommended)
+### Option 1: Download (easiest)
+
+1. Download **`Tidy-<version>.dmg`** from the [latest release](https://github.com/Gokulakrishnxn/cleanmymac/releases/latest).
+2. Open it and **drag Tidy into Applications**.
+3. **The first time only**, macOS will say it can't verify the developer, because Tidy is free and
+   isn't notarized with a paid Apple Developer account. To open it:
+   - **Right-click Tidy.app → Open → Open**, or
+   - try to open it, then go to **System Settings → Privacy & Security** and click **Open Anyway**.
+
+   After that it opens normally. Prefer not to trust a downloaded build? Build it yourself (below).
+
+### Option 2: Build the DMG yourself
 
 ```bash
 git clone https://github.com/Gokulakrishnxn/cleanmymac.git
@@ -61,7 +83,7 @@ This creates:
 
 Open the DMG and **drag Tidy into Applications**.
 
-### Option 2: Run from Xcode
+### Option 3: Run from Xcode
 
 ```bash
 xcodegen generate
@@ -76,9 +98,8 @@ Press **⌘R** to build and run.
 - Xcode 16 or later (to build)
 - [XcodeGen](https://github.com/yonaskolb/XcodeGen): `brew install xcodegen`
 
-### First launch on another Mac
-
-Builds are ad-hoc signed, not notarized. A copy you build yourself opens normally. If you copy the app to a **different** Mac, macOS will block it the first time. To open it, right-click **Tidy.app → Open**, or go to **System Settings → Privacy & Security** and click **Open Anyway**.
+A copy you build yourself opens normally. Copy it to a different Mac and you'll get the same
+first-launch prompt as the download (see Option 1).
 
 ---
 
@@ -136,6 +157,15 @@ project.yml                  # XcodeGen project definition
 
 ---
 
+## Contributing
+
+Issues and pull requests are welcome. See [CONTRIBUTING.md](CONTRIBUTING.md) for how to build,
+test and submit changes.
+
 ## License
 
-No license yet. All rights reserved by the author until one is added.
+Tidy is free and open-source software, released under the [MIT License](LICENSE).
+You can use, copy, modify and distribute it, including commercially, as long as the copyright
+notice is kept.
+
+Tidy is an independent project and isn't affiliated with any other Mac cleaning app.
