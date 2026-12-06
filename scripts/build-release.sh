@@ -1,7 +1,9 @@
 #!/bin/bash
 # Builds an optimized Release copy of Tidy and packages it as a drag-to-install DMG.
 #   ./scripts/build-release.sh
-# Output: dist/Tidy.app and dist/Tidy-<version>.dmg
+# Output: dist/Tidy.app, dist/Tidy-<version>.dmg and dist/Tidy.dmg
+# Upload both DMGs to each release: the website's download button links to
+# releases/latest/download/Tidy.dmg, which only works if that exact name exists.
 set -euo pipefail
 
 cd "$(dirname "$0")/.."
@@ -36,7 +38,8 @@ ln -s /Applications "$STAGE/Applications"
 hdiutil create -volname "Tidy $VERSION" -srcfolder "$STAGE" -ov -format UDZO \
   "$DIST/Tidy-$VERSION.dmg" >/dev/null
 rm -rf "$STAGE"
+cp "$DIST/Tidy-$VERSION.dmg" "$DIST/Tidy.dmg"
 
 echo "✓ Done"
 echo "  App: $DIST/Tidy.app"
-echo "  DMG: $DIST/Tidy-$VERSION.dmg"
+echo "  DMG: $DIST/Tidy-$VERSION.dmg (+ Tidy.dmg for the website's download link)"

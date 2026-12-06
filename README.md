@@ -59,7 +59,7 @@
 
 ### Option 1: Download (easiest)
 
-1. Download **`Tidy-<version>.dmg`** from the [latest release](https://github.com/Gokulakrishnxn/Tidy/releases/latest).
+1. Download **Tidy.dmg** from [gokulakrishnan.dev/projects/tidy](https://www.gokulakrishnan.dev/projects/tidy) or the [latest release](https://github.com/Gokulakrishnxn/Tidy/releases/latest).
 2. Open it and **drag Tidy into Applications**.
 3. **The first time only**, macOS will say it can't verify the developer, because Tidy is free and
    isn't notarized with a paid Apple Developer account. To open it:
