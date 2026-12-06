@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Gokulakrishnxn/cleanmymac/releases/latest"><img src="https://img.shields.io/github/v/release/Gokulakrishnxn/cleanmymac?label=download&color=8a4bf0" alt="Download"></a>
+  <a href="https://github.com/Gokulakrishnxn/Tidy/releases/latest"><img src="https://img.shields.io/github/v/release/Gokulakrishnxn/Tidy?label=download&color=8a4bf0" alt="Download"></a>
   <img src="https://img.shields.io/badge/macOS-14%2B-555" alt="macOS 14+">
   <img src="https://img.shields.io/badge/Swift-SwiftUI-f05138" alt="SwiftUI">
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-2ea44f" alt="MIT License"></a>
@@ -59,7 +59,7 @@
 
 ### Option 1: Download (easiest)
 
-1. Download **`Tidy-<version>.dmg`** from the [latest release](https://github.com/Gokulakrishnxn/cleanmymac/releases/latest).
+1. Download **`Tidy-<version>.dmg`** from the [latest release](https://github.com/Gokulakrishnxn/Tidy/releases/latest).
 2. Open it and **drag Tidy into Applications**.
 3. **The first time only**, macOS will say it can't verify the developer, because Tidy is free and
    isn't notarized with a paid Apple Developer account. To open it:
@@ -71,8 +71,8 @@
 ### Option 2: Build the DMG yourself
 
 ```bash
-git clone https://github.com/Gokulakrishnxn/cleanmymac.git
-cd cleanmymac
+git clone https://github.com/Gokulakrishnxn/Tidy.git
+cd Tidy
 ./scripts/build-release.sh
 ```
 

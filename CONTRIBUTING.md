@@ -4,7 +4,7 @@ Thanks for helping out! Bug reports, ideas and pull requests are all welcome.
 
 ## Reporting a bug
 
-Open an [issue](https://github.com/Gokulakrishnxn/cleanmymac/issues) and include:
+Open an [issue](https://github.com/Gokulakrishnxn/Tidy/issues) and include:
 
 - your macOS version and Mac (Apple Silicon or Intel)
 - what you did, what you expected, and what happened
