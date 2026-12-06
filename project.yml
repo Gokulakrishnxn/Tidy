@@ -1,0 +1,33 @@
+name: Tidy
+options:
+  bundleIdPrefix: app.tidy
+  deploymentTarget:
+    macOS: "14.0"
+targets:
+  Tidy:
+    type: application
+    platform: macOS
+    sources: [Tidy]
+    entitlements:
+      path: Tidy/Tidy.entitlements
+      properties:
+        com.apple.security.app-sandbox: false
+        com.apple.security.automation.apple-events: true
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: app.tidy.Tidy
+        PRODUCT_NAME: Tidy
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        SWIFT_VERSION: "5.0"
+        MARKETING_VERSION: "0.1.0"
+        CURRENT_PROJECT_VERSION: 1
+        GENERATE_INFOPLIST_FILE: YES
+        INFOPLIST_KEY_CFBundleDisplayName: Tidy
+        INFOPLIST_KEY_LSApplicationCategoryType: public.app-category.utilities
+        INFOPLIST_KEY_NSAppleEventsUsageDescription: "Tidy asks Finder to empty the Trash for you."
+        INFOPLIST_KEY_NSDesktopFolderUsageDescription: "Tidy looks for large files on your Desktop."
+        INFOPLIST_KEY_NSDocumentsFolderUsageDescription: "Tidy looks for large files in Documents."
+        INFOPLIST_KEY_NSDownloadsFolderUsageDescription: "Tidy looks for old installers and large files in Downloads."
+        ENABLE_HARDENED_RUNTIME: YES
+        CODE_SIGN_IDENTITY: "-"
+        CODE_SIGN_STYLE: Manual
